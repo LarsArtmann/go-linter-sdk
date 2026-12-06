@@ -31,6 +31,9 @@ nix flake check         # validate flake
 
 No Makefile. No justfile. Everything via `flake.nix`.
 
+- Plain `buildflow` is the canonical gate (`--dry-run --verbose` first); never overlap two
+  full BuildFlow runs (SQLITE_BUSY on every checkpoint).
+
 ## Architecture
 
 Core types in package `linter`:
